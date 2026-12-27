@@ -13,7 +13,6 @@ jobs:
       - run: python kaynak/canli.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

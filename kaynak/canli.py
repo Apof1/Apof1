@@ -1,5 +1,5 @@
 # Live pictures: WakaTime week and the contribution table with a cat. GitHub runs this every morning.
-import base64,json,os,sys,urllib.error,urllib.request
+import json,os,urllib.request
 from banner import text
 import kartlar as K
 def get(u,h,b=None): return json.load(urllib.request.urlopen(urllib.request.Request(u,data=b,headers={'User-Agent':'profile-card',**h}),timeout=40))
@@ -38,8 +38,7 @@ if __name__=='__main__':
     u=os.environ.get('GITHUB_REPOSITORY_OWNER','Apof1')
     q='query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionLevel weekday}}}}}}'
     r=get('https://api.github.com/graphql',{'Authorization':'bearer '+os.environ['GITHUB_TOKEN']},json.dumps({'query':q,'variables':{'u':u}}).encode()); cat(r['data']['user']['contributionsCollection']['contributionCalendar'])
-    k=os.environ.get('WAKATIME_API_KEY')
-    if k:
-        try: waka(get('https://api.wakatime.com/api/v1/users/current/stats/last_7_days',{'Authorization':'Basic '+base64.b64encode(k.strip().encode()).decode()})['data'])
-        except urllib.error.HTTPError as e: print('::warning::WakaTime',e.code,e.read()[:200].decode('utf8','replace'))  # the cat must still be drawn
-    else: print('WAKATIME_API_KEY yok, WakaTime resmi eskisi gibi kaldi')
+    try:  # public share link, no key needed; the cat must be drawn even when WakaTime is down
+        L=get('https://wakatime.com/share/@TexaPY/4c5adc79-3717-4a95-b425-22a4925ff518.json',{})['data']; L=[{'name':l['name'],'total_seconds':float(l['decimal'])*3600} for l in L]
+        waka({'total_seconds':sum(l['total_seconds'] for l in L),'languages':L})
+    except Exception as e: print('::warning::WakaTime',type(e).__name__,e)
