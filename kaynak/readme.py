@@ -11,9 +11,9 @@ I build drones and the electronics and software that keep them in the air. Techn
 
 - **Quadplane:** the open AWR-721 design, reworked so every part fits a home 3D printer.
 - **TEKNOFEST 2024:** a silent-propeller UAV and a high school rocket, two projects in the same season.
-- **Teaching:** showed high school students how to design and build a drone from scratch.''',True)+'\n'+sec('sec_vision','Things that see',card('tracker','Target tracker')+'\n'+card('ipcam','ipcam')+'\n'+card('opencv','OpenCV projects',U+'My-OpenCV-Projects')+'''
+- **Teaching:** showed high school students how to design and build a drone from scratch.''',True)+'\n'+sec('sec_vision','Things that see',card('tracker','Target tracker',U+'DusmanGoruldu')+'\n'+card('ipcam','ipcam')+'\n'+card('opencv','OpenCV projects',U+'My-OpenCV-Projects')+'''
 
-- **Target tracker:** predicts where the target is going and turns two servos toward it. Distance and state show on an LCD.
+- **[Target tracker](https://github.com/Apof1/DusmanGoruldu):** predicts where the target is going and turns two servos toward it. Distance and state show on an LCD.
 - **ipcam:** live view, recordings and person detection on a Raspberry Pi 5 with a Hailo-8, plus its own Android app. Clips start 10 seconds before the event.
 - **[OpenCV projects](https://github.com/Apof1/My-OpenCV-Projects):** the small experiments it all started from.''')+'\n'+sec('sec_touch','Things you hold',card('passa','PasSA')+'\n'+card('keychains','Keychains',U+'Keychains')+'''
 
