@@ -46,7 +46,7 @@ I build drones and the electronics and software that keep them in the air. Techn
 <a href="https://modrinth.com/mod/mcp-companion"><picture><source media="(prefers-color-scheme: dark)" srcset="img/companion-dark.svg"><img src="img/companion-light.svg" alt="MCP Companion" width="49%"></picture></a>
 <a href="https://burdayimapp.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/burdayim-dark.svg"><img src="img/burdayim-light.svg" alt="Burdayım" width="49%"></picture></a>
 
-- **[Günü Gelince](https://gunugelince.com):** write today, open in 2044. Encrypted in the browser before it is sent. Still in testing.
+- **[Günü Gelince](https://gunugelince.com):** write today, open in 2044. Encrypted in the browser before it is sent. Still in testing. [Code](https://github.com/Apof1/GunuGelince)
 - **Panom:** 44 home screen widgets and a pixel cat, built for my own phone.
 - **[MCP Companion](https://github.com/Apof1/mcpfabric):** ask in the game chat and it fetches, mines, builds or guards. Fork of MCP Fabric.
 - **[Burdayım](https://burdayimapp.vercel.app):** the teacher projects the code, students scan it, names appear at once. A team project: built by Elif Eylül Eryılmaz, Eylül Yağmur Gazelci and Yağmur Akdağ, managed by me.
@@ -59,4 +59,4 @@ I build drones and the electronics and software that keep them in the air. Techn
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/tools-dark.svg"><img src="img/tools-light.svg" alt="Python, C, JavaScript, OpenCV, Arduino, STM32, Raspberry Pi, Jetson, Pixhawk, Fusion 360, SolidWorks, React Native, Linux, Git" width="100%"></picture>
 
-<p align="center"><a href="https://texa.anlayana.com">Website</a> · <a href="https://linkedin.com/in/abdullah-tambaş-4b30022b3">LinkedIn</a> · <a href="https://instagram.com/abdullah.tambas">Instagram</a></p>
+<p align="center"><a href="https://texa.anlayana.com">Website</a> · <a href="https://www.linkedin.com/in/abdullah-tambas/">LinkedIn</a> · <a href="https://instagram.com/abdullah.tambas">Instagram</a></p>
