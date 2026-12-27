@@ -1,0 +1,21 @@
+name: Canlı resimler
+on:
+  schedule: [{ cron: "17 4 * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ciz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q fonttools==4.69.1
+      - run: python kaynak/canli.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img
+          git diff --cached --quiet || (git commit -m "Canlı resimler güncellendi" && git push)
