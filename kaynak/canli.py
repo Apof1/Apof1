@@ -1,5 +1,5 @@
 # Live pictures: WakaTime week and the contribution table with a cat. GitHub runs this every morning.
-import base64,json,os,sys,urllib.request
+import base64,json,os,sys,urllib.error,urllib.request
 from banner import text
 import kartlar as K
 def get(u,h,b=None): return json.load(urllib.request.urlopen(urllib.request.Request(u,data=b,headers={'User-Agent':'profile-card',**h}),timeout=40))
@@ -39,5 +39,7 @@ if __name__=='__main__':
     q='query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionLevel weekday}}}}}}'
     r=get('https://api.github.com/graphql',{'Authorization':'bearer '+os.environ['GITHUB_TOKEN']},json.dumps({'query':q,'variables':{'u':u}}).encode()); cat(r['data']['user']['contributionsCollection']['contributionCalendar'])
     k=os.environ.get('WAKATIME_API_KEY')
-    if k: waka(get('https://wakatime.com/api/v1/users/current/stats/last_7_days',{'Authorization':'Basic '+base64.b64encode(k.encode()).decode()})['data'])
+    if k:
+        try: waka(get('https://api.wakatime.com/api/v1/users/current/stats/last_7_days',{'Authorization':'Basic '+base64.b64encode(k.strip().encode()).decode()})['data'])
+        except urllib.error.HTTPError as e: print('::warning::WakaTime',e.code,e.read()[:200].decode('utf8','replace'))  # the cat must still be drawn
     else: print('WAKATIME_API_KEY yok, WakaTime resmi eskisi gibi kaldi')
