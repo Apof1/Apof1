@@ -49,7 +49,7 @@ I build drones and the electronics and software that keep them in the air. Techn
 - **[Günü Gelince](https://gunugelince.com):** write today, open in 2044. Encrypted in the browser before it is sent. Still in testing.
 - **Panom:** 44 home screen widgets and a pixel cat, built for my own phone.
 - **[MCP Companion](https://github.com/Apof1/mcpfabric):** ask in the game chat and it fetches, mines, builds or guards. Fork of MCP Fabric.
-- **[Burdayım](https://burdayimapp.vercel.app):** the teacher projects the code, students scan it, names appear at once.
+- **[Burdayım](https://burdayimapp.vercel.app):** the teacher projects the code, students scan it, names appear at once. A team project: built by Elif Eylül Eryılmaz, Eylül Yağmur Gazelci and Yağmur Akdağ, managed by me.
 
 </details>
 
