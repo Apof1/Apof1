@@ -31,10 +31,10 @@ I build drones and the electronics and software that keep them in the air. Techn
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="img/sec_touch-dark.svg"><img src="img/sec_touch-light.svg" alt="Things you hold" width="96%"></picture></summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/passa-dark.svg"><img src="img/passa-light.svg" alt="PasSA" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/keychains-dark.svg"><img src="img/keychains-light.svg" alt="Keychains" width="49%"></picture>
+<a href="https://github.com/Apof1/Keychains"><picture><source media="(prefers-color-scheme: dark)" srcset="img/keychains-dark.svg"><img src="img/keychains-light.svg" alt="Keychains" width="49%"></picture></a>
 
 - **PasSA:** the device itself decides who gets in, so it keeps working when the network is down.
-- **Keychains:** one board, three printed cases: tactical, cat and pastel goth.
+- **[Keychains](https://github.com/Apof1/Keychains):** one board, three printed cases: tactical, cat and pastel goth.
 
 </details>
 
@@ -42,12 +42,12 @@ I build drones and the electronics and software that keep them in the air. Techn
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="img/sec_apps-dark.svg"><img src="img/sec_apps-light.svg" alt="Things you tap" width="96%"></picture></summary>
 
 <a href="https://gunugelince.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/gunugelince-dark.svg"><img src="img/gunugelince-light.svg" alt="Günü Gelince" width="49%"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/panom-dark.svg"><img src="img/panom-light.svg" alt="Panom" width="49%"></picture>
+<a href="https://github.com/Apof1/Panom-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/panom-dark.svg"><img src="img/panom-light.svg" alt="Panom" width="49%"></picture></a>
 <a href="https://modrinth.com/mod/mcp-companion"><picture><source media="(prefers-color-scheme: dark)" srcset="img/companion-dark.svg"><img src="img/companion-light.svg" alt="MCP Companion" width="49%"></picture></a>
 <a href="https://burdayimapp.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/burdayim-dark.svg"><img src="img/burdayim-light.svg" alt="Burdayım" width="49%"></picture></a>
 
 - **[Günü Gelince](https://gunugelince.com):** write today, open in 2044. Encrypted in the browser before it is sent. Still in testing. [Code](https://github.com/Apof1/GunuGelince)
-- **Panom:** 44 home screen widgets and a pixel cat, built for my own phone.
+- **[Panom](https://github.com/Apof1/Panom-app):** 44 home screen widgets and a pixel cat, built for my own phone.
 - **[MCP Companion](https://github.com/Apof1/mcpfabric):** ask in the game chat and it fetches, mines, builds or guards. Fork of MCP Fabric.
 - **[Burdayım](https://burdayimapp.vercel.app):** the teacher projects the code, students scan it, names appear at once. A team project: built by Elif Eylül Eryılmaz, Eylül Yağmur Gazelci and Yağmur Akdağ, managed by me.
 
