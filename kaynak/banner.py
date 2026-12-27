@@ -30,12 +30,12 @@ def text(s,x,y,size,f,fill,anchor='l',ls=0,extra=''):
 W_,H_=1200,360; cx,cy,R=960,180,138
 def make(dark):
     bg,ink,dim,line=('#0b0f14','#f2f4f7','#8b96a5','#232b36') if dark else ('#f4f6f8','#11161d','#5a6675','#d3dae2')
-    ink,dim='#fff','#f1e4d6'                              # over the photo, both themes use light text
+    bg,ink,dim='#0b0f14','#f2f4f7','#a9b2bf'                              # over the photo, both themes use light text
     foto=base64.b64encode(open(os.path.join(H,'kapak.jpg'),'rb').read()).decode()
     sky,gnd,yel='#2f7fd0','#8a5a2b','#ffc53d'; o=[]
     A=o.append; A(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W_} {H_}" role="img" aria-label="Abdullah Tambaş. Drones, embedded systems, computer vision. Ankara.">')
     A('<style>@keyframes roll{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(11deg)}}@keyframes pitch{0%,100%{transform:translateY(-13px)}50%{transform:translateY(15px)}}.r{animation:roll 14s ease-in-out infinite;transform-origin:960px 180px}.p{animation:pitch 9s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.r,.p{animation:none}}</style>')
-    A(f'<defs><clipPath id="c"><circle cx="{cx}" cy="{cy}" r="{R}"/></clipPath><clipPath id="k"><rect width="{W_}" height="{H_}" rx="18"/></clipPath><linearGradient id="g"><stop offset="0" stop-color="#0b0805" stop-opacity=".78"/><stop offset=".3" stop-color="#0b0805" stop-opacity=".52"/><stop offset=".45" stop-color="#0b0805" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#k)"><rect width="{W_}" height="{H_}" fill="{bg}"/><image href="data:image/jpeg;base64,{foto}" width="{W_}" height="{H_}" preserveAspectRatio="xMidYMid slice"/><rect width="{W_}" height="{H_}" fill="url(#g)"/></g>')
+    A(f'<defs><clipPath id="c"><circle cx="{cx}" cy="{cy}" r="{R}"/></clipPath><clipPath id="k"><rect width="{W_}" height="{H_}" rx="18"/></clipPath></defs><g clip-path="url(#k)"><rect width="{W_}" height="{H_}" fill="{bg}"/><image href="data:image/jpeg;base64,{foto}" width="{W_}" height="{H_}" preserveAspectRatio="xMidYMid slice"/></g>')
     A(text('ABDULLAH',64,142,82,'b',ink)); A(text('TAMBAŞ',64,232,82,'b',ink))
     A(text('drones / embedded / computer vision',66,288,25,'r',dim))
     A(f'<g clip-path="url(#c)"><g class="r"><g class="p"><rect x="{cx-260}" y="{cy-420}" width="520" height="420" fill="{sky}"/><rect x="{cx-260}" y="{cy}" width="520" height="420" fill="{gnd}"/><path d="M{cx-260} {cy}H{cx+260}" stroke="#fff" stroke-width="3"/>')
