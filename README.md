@@ -57,8 +57,6 @@ I build drones and the electronics and software that keep them in the air. Techn
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/cat-dark.svg"><img src="img/cat-light.svg" alt="My contributions, with a cat walking on them" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/waka-dark.svg"><img src="img/waka-light.svg" alt="Coding time this week, from WakaTime" width="100%"></picture>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/tools-dark.svg"><img src="img/tools-light.svg" alt="Python, C, JavaScript, OpenCV, Arduino, STM32, Raspberry Pi, Jetson, Pixhawk, Fusion 360, SolidWorks, React Native, Linux, Git" width="100%"></picture>
 
 <p align="center"><a href="https://texa.anlayana.com">Website</a> · <a href="https://linkedin.com/in/abdullah-tambaş-4b30022b3">LinkedIn</a> · <a href="https://instagram.com/abdullah.tambas">Instagram</a></p>
