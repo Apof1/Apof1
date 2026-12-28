@@ -8,7 +8,7 @@ I build drones and the electronics and software that keep them in the air. Techn
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/quadplane-dark.svg"><img src="img/quadplane-light.svg" alt="3D printed quadplane" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/teknofest-dark.svg"><img src="img/teknofest-light.svg" alt="TEKNOFEST 2024" width="49%"></picture>
 
-- **Quadplane:** the open AWR-721 design, reworked so every part fits a home 3D printer.
+- **Quadplane:** AWR-721 is a public, empty airframe design. I gave it life, and a job. Pixhawk inside, 3D printed body.
 - **TEKNOFEST 2024:** a silent-propeller UAV and a high school rocket, two projects in the same season.
 - **Teaching:** showed high school students how to design and build a drone from scratch.
 
