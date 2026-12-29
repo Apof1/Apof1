@@ -17,11 +17,11 @@ I build drones and the electronics and software that keep them in the air. Techn
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="img/sec_vision-dark.svg"><img src="img/sec_vision-light.svg" alt="Things that see" width="96%"></picture></summary>
 
-<a href="https://github.com/Apof1/DusmanGoruldu"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tracker-dark.svg"><img src="img/tracker-light.svg" alt="Target tracker" width="49%"></picture></a>
+<a href="https://github.com/Apof1/HedefTakip"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tracker-dark.svg"><img src="img/tracker-light.svg" alt="Target tracker" width="49%"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/ipcam-dark.svg"><img src="img/ipcam-light.svg" alt="ipcam" width="49%"></picture>
 <a href="https://github.com/Apof1/My-OpenCV-Projects"><picture><source media="(prefers-color-scheme: dark)" srcset="img/opencv-dark.svg"><img src="img/opencv-light.svg" alt="OpenCV projects" width="49%"></picture></a>
 
-- **[Target tracker](https://github.com/Apof1/DusmanGoruldu):** predicts where the target is going and turns two servos toward it. Distance and state show on an LCD.
+- **[Target tracker](https://github.com/Apof1/HedefTakip):** predicts where the target is going and turns two servos toward it. Distance and state show on an LCD.
 - **ipcam:** live view, recordings and person detection on a Raspberry Pi 5 with a Hailo-8, plus its own Android app. Clips start 10 seconds before the event.
 - **[OpenCV projects](https://github.com/Apof1/My-OpenCV-Projects):** the small experiments it all started from.
 
