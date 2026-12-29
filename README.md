@@ -1,4 +1,4 @@
-<p align="right"><a href="README.tr.md"><img src="img/dil/tr-off.svg" height="30" alt="Türkçe"></a> <a href="README.md"><img src="img/dil/en-on.svg" height="30" alt="English"></a></p>
+<p align="right"><a href="README.tr.md"><img src="img/dil/tr-off.svg" height="34" alt="Türkçe"></a> <a href="README.md"><img src="img/dil/en-on.svg" height="34" alt="English"></a></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.svg"><img src="img/banner-light.svg" alt="Abdullah Tambaş. Drones, embedded systems, computer vision." width="100%"></picture>
 
