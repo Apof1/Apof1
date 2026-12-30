@@ -63,4 +63,4 @@ Drone yapıyorum, onları havada tutan elektroniği ve yazılımı da. **Eper Te
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/tools-dark.svg"><img src="img/tools-light.svg" alt="Python, C, JavaScript, OpenCV, Arduino, STM32, ESP32, Raspberry Pi, Jetson, Pixhawk, Fusion 360, SolidWorks, React Native, Linux, Git" width="100%"></picture>
 
-<p align="center"><a href="https://texa.anlayana.com">Web sitesi</a> · <a href="https://www.linkedin.com/in/abdullah-tambas/">LinkedIn</a> · <a href="https://instagram.com/abdullah.tambas">Instagram</a></p>
+<p align="center"><a href="https://texa.anlayana.com">Web sitesi</a> · <a href="https://www.linkedin.com/in/abdullah-tambas/">LinkedIn</a> · <a href="https://instagram.com/Apof1_">Instagram</a></p>

@@ -25,6 +25,6 @@ I build drones and the electronics and software that keep them in the air. Techn
 - **[MCP Companion](https://github.com/Apof1/mcpfabric):** ask in the game chat and it fetches, mines, builds or guards. Fork of MCP Fabric.
 - **[Burdayım](https://burdayimapp.vercel.app):** the teacher projects the code, students scan it, names appear at once. A team project: built by Elif Eylül Eryılmaz, Eylül Yağmur Gazelci and Yağmur Akdağ, managed by me.''')+'\n<br>\n\n'+pic('cat','My contributions, with a cat walking on them','100%')+'\n\n'+pic('waka','Coding time this week, from WakaTime','100%')+'\n\n'+pic('tools','Python, C, JavaScript, OpenCV, Arduino, STM32, Raspberry Pi, Jetson, Pixhawk, Fusion 360, SolidWorks, React Native, Linux, Git','100%')+'''
 
-<p align="center"><a href="https://texa.anlayana.com">Website</a> · <a href="https://www.linkedin.com/in/abdullah-tambas/">LinkedIn</a> · <a href="https://instagram.com/abdullah.tambas">Instagram</a></p>
+<p align="center"><a href="https://texa.anlayana.com">Website</a> · <a href="https://www.linkedin.com/in/abdullah-tambas/">LinkedIn</a> · <a href="https://instagram.com/Apof1_">Instagram</a></p>
 '''
 open(os.path.join(H,'..','README.md'),'w',encoding='utf8').write(md)
